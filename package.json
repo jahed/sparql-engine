@@ -68,7 +68,7 @@
   },
   "peerDependencies": {
     "@seald-io/binary-search-tree": "^1.0.3",
-    "js-md5": "^0.9.2",
+    "js-md5": ">=0.9.2 <1.0.0",
     "lru-cache": "^11.1.0",
     "sparqljs": "^3.7.3",
     "rxjs": "^8.0.0-alpha.14",
