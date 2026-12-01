@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 import StageBuilder from "./stage-builder.ts";
 
-import type { GroupPattern } from "sparqljs";
+import type { GroupPattern } from "@jahed/sparqljs";
 import { Pipeline } from "../../engine/pipeline/pipeline.ts";
 import minus from "../../operators/minus.ts";
 import { BindingBase, Bindings } from "../../rdf/bindings.ts";

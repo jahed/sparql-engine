@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: MIT
+import type { ConstructQuery } from "@jahed/sparqljs";
 import { compact } from "lodash-es";
-import type { ConstructQuery } from "sparqljs";
 import type { PipelineStage } from "../../engine/pipeline/pipeline-engine.ts";
 import { Pipeline } from "../../engine/pipeline/pipeline.ts";
 import type { Bindings } from "../../rdf/bindings.ts";

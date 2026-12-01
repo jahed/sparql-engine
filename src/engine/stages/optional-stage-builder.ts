@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 import StageBuilder from "./stage-builder.ts";
 
-import type { OptionalPattern } from "sparqljs";
+import type { OptionalPattern } from "@jahed/sparqljs";
 import optional from "../../operators/optional.ts";
 import type { Bindings } from "../../rdf/bindings.ts";
 import ExecutionContext from "../context/execution-context.ts";

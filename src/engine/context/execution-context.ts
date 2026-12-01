@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-import type { IriTerm } from "sparqljs";
+import type { IriTerm } from "@jahed/sparqljs";
 import type { BGPCache } from "../cache/types.ts";
 import { QueryHints } from "./query-hints.ts";
 

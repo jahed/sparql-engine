@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: MIT
+import type { ValuePatternRow } from "@jahed/sparqljs";
 import type { Quad_Predicate, Quad_Subject } from "@rdfjs/types";
 import { isNull, isUndefined } from "lodash-es";
 import { stringToTerm, termToString } from "rdf-string";
-import type { ValuePatternRow } from "sparqljs";
 import type { EngineTriple, EngineTripleValue } from "../types.ts";
 import { isVariable } from "../utils/rdf.ts";
 

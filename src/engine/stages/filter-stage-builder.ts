@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-import type { FilterPattern, OperationExpression } from "sparqljs";
+import type { FilterPattern, OperationExpression } from "@jahed/sparqljs";
 import exists from "../../operators/exists.ts";
 import type { CustomFunctions } from "../../operators/expressions/sparql-expression.ts";
 import sparqlFilter from "../../operators/sparql-filter.ts";

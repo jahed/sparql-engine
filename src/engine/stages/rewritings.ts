@@ -1,14 +1,14 @@
 // SPDX-License-Identifier: MIT
 import type {
-  BgpPattern,
-  ClearDropOperation,
-  CopyMoveAddOperation,
-  GraphOrDefault,
-  GraphPattern,
-  GraphQuads,
-  InsertDeleteOperation,
-  Triple,
-} from "sparqljs";
+    BgpPattern,
+    ClearDropOperation,
+    CopyMoveAddOperation,
+    GraphOrDefault,
+    GraphPattern,
+    GraphQuads,
+    InsertDeleteOperation,
+    Triple,
+} from "@jahed/sparqljs";
 import Dataset from "../../rdf/dataset.ts";
 import { VARIABLE_o, VARIABLE_p, VARIABLE_s } from "../../utils/rdf.ts";
 

@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: MIT
+import type { Expression, PropertyPath } from "@jahed/sparqljs";
 import type { Literal, NamedNode, Quad, Variable } from "@rdfjs/types";
-import type { Expression, PropertyPath } from "sparqljs";
 
 export type Primitive = number | string | boolean;
 

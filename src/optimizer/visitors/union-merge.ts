@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: MIT
+import type { Pattern, UnionPattern } from "@jahed/sparqljs";
 import { cloneDeep, partition } from "lodash-es";
-import type { Pattern, UnionPattern } from "sparqljs";
 import PlanVisitor from "../plan-visitor.ts";
 
 /**

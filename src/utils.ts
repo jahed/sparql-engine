@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-import type { BgpPattern, BlockPattern, Pattern, Query } from "sparqljs";
+import type { BgpPattern, BlockPattern, Pattern, Query } from "@jahed/sparqljs";
 import type { PipelineStage } from "./engine/pipeline/pipeline-engine.ts";
 import { Pipeline } from "./engine/pipeline/pipeline.ts";
 import { Bindings } from "./rdf/bindings.ts";

@@ -1,24 +1,24 @@
 // SPDX-License-Identifier: MIT
+import type { PropertyPath } from "@jahed/sparqljs";
 import { termToString } from "rdf-string";
-import type { PropertyPath } from "sparqljs";
 import type { PipelineStage } from "../../../engine/pipeline/pipeline-engine.ts";
 import { Pipeline } from "../../../engine/pipeline/pipeline.ts";
 import { Bindings } from "../../../rdf/bindings.ts";
 import Graph from "../../../rdf/graph.ts";
 import type {
-  EngineObject,
-  EnginePredicate,
-  EngineSubject,
-  EngineTriple,
-  EngineTripleValue,
+    EngineObject,
+    EnginePredicate,
+    EngineSubject,
+    EngineTriple,
+    EngineTripleValue,
 } from "../../../types.ts";
 import {
-  isVariable,
-  RDF,
-  UNBOUND,
-  VARIABLE_o,
-  VARIABLE_p,
-  VARIABLE_s,
+    isVariable,
+    RDF,
+    UNBOUND,
+    VARIABLE_o,
+    VARIABLE_p,
+    VARIABLE_s,
 } from "../../../utils/rdf.ts";
 import ExecutionContext from "../../context/execution-context.ts";
 import PathStageBuilder from "../path-stage-builder.ts";

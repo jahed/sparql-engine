@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: MIT
+import type { IriTerm, VariableTerm } from "@jahed/sparqljs";
 import { isInteger, isNaN, isNull } from "lodash-es";
-import type { IriTerm, VariableTerm } from "sparqljs";
 import boundJoin from "../../operators/join/bound-join.ts";
 import { BindingBase, Bindings } from "../../rdf/bindings.ts";
 import Graph from "../../rdf/graph.ts";
@@ -8,13 +8,13 @@ import { GRAPH_CAPABILITY } from "../../rdf/graph_capability.ts";
 import type { EngineTriple, EngineTripleValue } from "../../types.ts";
 import { cacheEvalBGP } from "../../utils/evaluation.ts";
 import {
-  createFloat,
-  createInteger,
-  isBlank,
-  isIRI,
-  isLiteral,
-  isVariable,
-  RDF,
+    createFloat,
+    createInteger,
+    isBlank,
+    isIRI,
+    isLiteral,
+    isVariable,
+    RDF,
 } from "../../utils/rdf.ts";
 import ExecutionContext from "../context/execution-context.ts";
 import { parseHints } from "../context/query-hints.ts";
@@ -22,15 +22,15 @@ import ContextSymbols from "../context/symbols.ts";
 import type { PipelineStage } from "../pipeline/pipeline-engine.ts";
 import { Pipeline } from "../pipeline/pipeline.ts";
 import {
-  extractFullTextSearchQueries,
-  SES_matchAllTerms,
-  SES_maxRank,
-  SES_maxRelevance,
-  SES_minRank,
-  SES_minRelevance,
-  SES_rank,
-  SES_relevance,
-  SES_search,
+    extractFullTextSearchQueries,
+    SES_matchAllTerms,
+    SES_maxRank,
+    SES_maxRelevance,
+    SES_minRank,
+    SES_minRelevance,
+    SES_rank,
+    SES_relevance,
+    SES_search,
 } from "./rewritings/fts.ts";
 import StageBuilder from "./stage-builder.ts";
 

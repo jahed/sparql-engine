@@ -2,11 +2,11 @@
 import type { PipelineStage } from "../engine/pipeline/pipeline-engine.ts";
 import { Pipeline } from "../engine/pipeline/pipeline.ts";
 import {
-  type CustomFunctions,
-  SPARQLExpression,
+    type CustomFunctions,
+    SPARQLExpression,
 } from "./expressions/sparql-expression.ts";
 
-import type { Expression } from "sparqljs";
+import type { Expression } from "@jahed/sparqljs";
 import { Bindings } from "../rdf/bindings.ts";
 import { literalIsBoolean, termIsLiteral, termToValue } from "../utils/rdf.ts";
 

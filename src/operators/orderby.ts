@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-import type { Ordering, Term } from "sparqljs";
+import type { Ordering, Term } from "@jahed/sparqljs";
 import type { PipelineStage } from "../engine/pipeline/pipeline-engine.ts";
 import { Pipeline } from "../engine/pipeline/pipeline.ts";
 

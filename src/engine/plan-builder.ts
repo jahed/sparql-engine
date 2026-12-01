@@ -1,22 +1,21 @@
 // SPDX-License-Identifier: MIT
-import { isNull, isUndefined, partition, some, sortBy } from "lodash-es";
 import type {
-  BgpPattern,
-  ConstructQuery,
-  Pattern,
-  Query,
-  SparqlQuery,
-  Triple,
-  Variable,
-  VariableExpression,
-} from "sparqljs";
+    BgpPattern,
+    ConstructQuery,
+    Pattern,
+    Query,
+    SparqlQuery,
+    Triple,
+    Variable,
+    VariableExpression,
+} from "@jahed/sparqljs";
+import { isNull, isUndefined, partition, some, sortBy } from "lodash-es";
 import type { PipelineStage } from "../engine/pipeline/pipeline-engine.ts";
 import { Pipeline } from "../engine/pipeline/pipeline.ts";
 import type { CustomFunctions } from "../operators/expressions/sparql-expression.ts";
 import ask from "../operators/modifiers/ask.ts";
 import construct from "../operators/modifiers/construct.ts";
 import select from "../operators/modifiers/select.ts";
-import type { Consumable } from "../operators/update/consumer.ts";
 import Optimizer from "../optimizer/optimizer.ts";
 import { BindingBase, Bindings } from "../rdf/bindings.ts";
 import Dataset from "../rdf/dataset.ts";

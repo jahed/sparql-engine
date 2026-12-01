@@ -1,15 +1,15 @@
 // SPDX-License-Identifier: MIT
 import { isArray } from "lodash-es";
 
-import type { Expression, VariableTerm } from "sparqljs";
+import type { Expression, VariableTerm } from "@jahed/sparqljs";
 import type { PipelineStage } from "../engine/pipeline/pipeline-engine.ts";
 import { Pipeline } from "../engine/pipeline/pipeline.ts";
 import { Bindings } from "../rdf/bindings.ts";
 import type { EngineTripleValue } from "../types.ts";
 import { UNBOUND } from "../utils/rdf.ts";
 import {
-  SPARQLExpression,
-  type CustomFunctions,
+    SPARQLExpression,
+    type CustomFunctions,
 } from "./expressions/sparql-expression.ts";
 
 /**

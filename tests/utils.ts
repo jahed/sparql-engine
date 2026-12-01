@@ -3,21 +3,21 @@ import type ExecutionContext from "@jahed/sparql-engine/engine/context/execution
 import type { PipelineStage } from "@jahed/sparql-engine/engine/pipeline/pipeline-engine.ts";
 import { Pipeline } from "@jahed/sparql-engine/engine/pipeline/pipeline.ts";
 import {
-  PlanBuilder,
-  type QueryOutput,
+    PlanBuilder,
+    type QueryOutput,
 } from "@jahed/sparql-engine/engine/plan-builder.ts";
 import type { CustomFunctions } from "@jahed/sparql-engine/operators/expressions/sparql-expression.ts";
 import Graph from "@jahed/sparql-engine/rdf/graph.ts";
 import HashMapDataset from "@jahed/sparql-engine/rdf/hashmap-dataset.ts";
 import type { EngineIRI, EngineTriple } from "@jahed/sparql-engine/types.ts";
 import { isVariable, RDF } from "@jahed/sparql-engine/utils/rdf.ts";
+import type { SparqlParser } from "@jahed/sparqljs";
+import { Parser } from "@jahed/sparqljs";
 import fs from "fs";
 import { isArray } from "lodash-es";
 import n3 from "n3";
 import type { NamedNode } from "rdf-data-factory";
 import { stringQuadToQuad, termToString } from "rdf-string";
-import type { SparqlParser } from "sparqljs";
-import { Parser } from "sparqljs";
 
 export type TestGraph = N3Graph | UnionN3Graph;
 

@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-import type { BindPattern } from "sparqljs";
+import type { BindPattern } from "@jahed/sparqljs";
 import bind from "../../operators/bind.ts";
 import type { CustomFunctions } from "../../operators/expressions/sparql-expression.ts";
 import type { Bindings } from "../../rdf/bindings.ts";

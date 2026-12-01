@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-import type { Expression, Grouping, Query, VariableTerm } from "sparqljs";
+import type { Expression, Grouping, Query, VariableTerm } from "@jahed/sparqljs";
 import bind from "../../operators/bind.ts";
 import type { CustomFunctions } from "../../operators/expressions/sparql-expression.ts";
 import filter from "../../operators/sparql-filter.ts";

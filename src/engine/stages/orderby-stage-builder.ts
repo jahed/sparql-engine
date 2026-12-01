@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 import StageBuilder from "./stage-builder.ts";
 
-import type { Ordering } from "sparqljs";
+import type { Ordering } from "@jahed/sparqljs";
 import orderby from "../../operators/orderby.ts";
 import type { Bindings } from "../../rdf/bindings.ts";
 import ExecutionContext from "../context/execution-context.ts";

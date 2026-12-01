@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-import type { SparqlQuery } from "sparqljs";
+import type { SparqlQuery } from "@jahed/sparqljs";
 import PlanVisitor from "./plan-visitor.ts";
 import UnionMerge from "./visitors/union-merge.ts";
 

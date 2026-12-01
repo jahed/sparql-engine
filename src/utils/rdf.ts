@@ -1,21 +1,21 @@
 // SPDX-License-Identifier: MIT
+import type { Triple, Wildcard } from "@jahed/sparqljs";
 import type {
-  BlankNode,
-  Literal,
-  NamedNode,
-  Quad,
-  Quad_Predicate,
+    BlankNode,
+    Literal,
+    NamedNode,
+    Quad,
+    Quad_Predicate,
 } from "@rdfjs/types";
 import { formatISO, parseISO } from "date-fns";
 import { DataFactory } from "rdf-data-factory";
-import type { Triple, Wildcard } from "sparqljs";
 import type {
-  EngineExpression,
-  EngineIRI,
-  EngineLiteral,
-  EngineTriple,
-  EngineTripleValue,
-  EngineVariable,
+    EngineExpression,
+    EngineIRI,
+    EngineLiteral,
+    EngineTriple,
+    EngineTripleValue,
+    EngineVariable,
 } from "../types.ts";
 
 export const RDF = new DataFactory();

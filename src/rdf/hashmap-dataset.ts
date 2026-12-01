@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: MIT
+import type { IriTerm } from "@jahed/sparqljs";
 import { termToString } from "rdf-string";
-import type { IriTerm } from "sparqljs";
 import Dataset from "./dataset.ts";
 import Graph from "./graph.ts";
 

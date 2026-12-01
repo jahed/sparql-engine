@@ -2,7 +2,7 @@
 import type { PipelineStage } from "../engine/pipeline/pipeline-engine.ts";
 import { Pipeline } from "../engine/pipeline/pipeline.ts";
 
-import type { Pattern } from "sparqljs";
+import type { Pattern } from "@jahed/sparqljs";
 import ExecutionContext from "../engine/context/execution-context.ts";
 import { PlanBuilder } from "../engine/plan-builder.ts";
 import { Bindings } from "../rdf/bindings.ts";

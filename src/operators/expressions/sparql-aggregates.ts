@@ -1,14 +1,14 @@
 // SPDX-License-Identifier: MIT
 import { maxBy, meanBy, minBy, sample } from "lodash-es";
 
-import type { VariableTerm } from "sparqljs";
+import type { VariableTerm } from "@jahed/sparqljs";
 import type { EngineTripleValue } from "../../types.ts";
 import {
-  asJS,
-  createInteger,
-  literalIsNumeric,
-  RDF,
-  termIsLiteral,
+    asJS,
+    createInteger,
+    literalIsNumeric,
+    RDF,
+    termIsLiteral,
 } from "../../utils/rdf.ts";
 
 type Term = EngineTripleValue;

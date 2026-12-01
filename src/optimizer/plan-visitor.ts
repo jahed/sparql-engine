@@ -1,18 +1,18 @@
 // SPDX-License-Identifier: MIT
-import { cloneDeep } from "lodash-es";
 import type {
-  BgpPattern,
-  BindPattern,
-  FilterPattern,
-  GraphPattern,
-  GroupPattern,
-  OptionalPattern,
-  Pattern,
-  ServicePattern,
-  SparqlQuery,
-  UnionPattern,
-  ValuesPattern,
-} from "sparqljs";
+    BgpPattern,
+    BindPattern,
+    FilterPattern,
+    GraphPattern,
+    GroupPattern,
+    OptionalPattern,
+    Pattern,
+    ServicePattern,
+    SparqlQuery,
+    UnionPattern,
+    ValuesPattern,
+} from "@jahed/sparqljs";
+import { cloneDeep } from "lodash-es";
 
 /**
  * A Visitor which performs a Depth-first traversal of a SPARQL query expression tree

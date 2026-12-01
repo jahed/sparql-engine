@@ -1,12 +1,12 @@
 // SPDX-License-Identifier: MIT
+import { Pipeline } from "@jahed/sparql-engine/engine/pipeline/pipeline.ts";
 import bind from "@jahed/sparql-engine/operators/bind.ts";
 import { BindingBase, Bindings } from "@jahed/sparql-engine/rdf/bindings.ts";
 import { createInteger, RDF } from "@jahed/sparql-engine/utils/rdf.ts";
+import type { OperationExpression } from "@jahed/sparqljs";
 import { expect } from "chai";
 import assert from "node:assert";
 import { describe, it } from "node:test";
-import type { OperationExpression } from "sparqljs";
-import { Pipeline } from "@jahed/sparql-engine/engine/pipeline/pipeline.ts";
 
 describe("Bind operator", () => {
   it("should bind results of valid SPARQL expression to a variable", async () => {

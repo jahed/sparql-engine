@@ -1,20 +1,20 @@
 // SPDX-License-Identifier: MIT
 import type {
-  BgpPattern,
-  ClearDropOperation,
-  GraphQuads,
-  InsertDeleteOperation,
-  IriTerm,
-  Query,
-  UpdateOperation,
-} from "sparqljs";
-import { Wildcard } from "sparqljs";
+    BgpPattern,
+    ClearDropOperation,
+    GraphQuads,
+    InsertDeleteOperation,
+    IriTerm,
+    Query,
+    UpdateOperation,
+} from "@jahed/sparqljs";
+import { Wildcard } from "@jahed/sparqljs";
 import construct from "../../operators/modifiers/construct.ts";
 import ActionConsumer from "../../operators/update/action-consumer.ts";
 import ClearConsumer from "../../operators/update/clear-consumer.ts";
 import {
-  ErrorConsumable,
-  type Consumable,
+    ErrorConsumable,
+    type Consumable,
 } from "../../operators/update/consumer.ts";
 import DeleteConsumer from "../../operators/update/delete-consumer.ts";
 import InsertConsumer from "../../operators/update/insert-consumer.ts";

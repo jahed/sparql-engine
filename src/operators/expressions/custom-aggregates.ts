@@ -1,13 +1,13 @@
 // SPDX-License-Identifier: MIT
 import { intersectionWith, isUndefined, sum, zip } from "lodash-es";
 
-import type { VariableTerm } from "sparqljs";
+import type { VariableTerm } from "@jahed/sparqljs";
 import type { EngineTripleValue } from "../../types.ts";
 import {
-  asJS,
-  createFloat,
-  literalIsNumeric,
-  termIsLiteral,
+    asJS,
+    createFloat,
+    literalIsNumeric,
+    termIsLiteral,
 } from "../../utils/rdf.ts";
 
 type Term = EngineTripleValue;

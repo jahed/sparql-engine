@@ -1,13 +1,13 @@
 // SPDX-License-Identifier: MIT
-import type { PropertyPath } from "sparqljs";
+import type { PropertyPath } from "@jahed/sparqljs";
 import { BindingBase, Bindings } from "../../rdf/bindings.ts";
 import Graph from "../../rdf/graph.ts";
 import type {
-  EngineIRI,
-  EngineObject,
-  EnginePathTriple,
-  EngineSubject,
-  EngineTriple,
+    EngineIRI,
+    EngineObject,
+    EnginePathTriple,
+    EngineSubject,
+    EngineTriple,
 } from "../../types.ts";
 import { isVariable } from "../../utils/rdf.ts";
 import ExecutionContext from "../context/execution-context.ts";

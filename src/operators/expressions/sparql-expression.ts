@@ -1,13 +1,13 @@
 // SPDX-License-Identifier: MIT
 import { isArray, merge, uniqBy } from "lodash-es";
 
-import { termToString } from "rdf-string";
 import type {
-  AggregateExpression,
-  Expression,
-  FunctionCallExpression,
-  OperationExpression,
-} from "sparqljs";
+    AggregateExpression,
+    Expression,
+    FunctionCallExpression,
+    OperationExpression,
+} from "@jahed/sparqljs";
+import { termToString } from "rdf-string";
 import { Bindings } from "../../rdf/bindings.ts";
 import type { EngineTripleValue } from "../../types.ts";
 import { isVariable } from "../../utils/rdf.ts";

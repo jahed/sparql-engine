@@ -1,9 +1,9 @@
 // SPDX-License-Identifier: MIT
 import UnionMerge from "@jahed/sparql-engine/optimizer/visitors/union-merge.ts";
 import { createLangLiteral, RDF } from "@jahed/sparql-engine/utils/rdf.ts";
+import type { BgpPattern, Pattern, SelectQuery, UnionPattern } from "@jahed/sparqljs";
 import { expect } from "chai";
 import { describe, it } from "node:test";
-import type { BgpPattern, Pattern, SelectQuery, UnionPattern } from "sparqljs";
 
 describe("Union merge optimization", () => {
   it("should merge several unions into a single top-level union", () => {

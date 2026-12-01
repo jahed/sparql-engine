@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: MIT
-import type { IriTerm, Query, ServicePattern } from "sparqljs";
-import { Wildcard } from "sparqljs";
+import type { IriTerm, Query, ServicePattern } from "@jahed/sparqljs";
+import { Wildcard } from "@jahed/sparqljs";
 import type { Bindings } from "../../rdf/bindings.ts";
 import ExecutionContext from "../context/execution-context.ts";
 import ContextSymbols from "../context/symbols.ts";
