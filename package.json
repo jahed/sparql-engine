@@ -1,6 +1,6 @@
 {
   "name": "@jahed/sparql-engine",
-  "version": "0.15.1",
+  "version": "0.16.0",
   "description": "SPARQL query engine for servers and web browsers.",
   "author": "Jahed Ahmed",
   "license": "MIT",
